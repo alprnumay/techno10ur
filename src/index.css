@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+:root {
+  color: #f8fafc;
+  background: #020617;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #020617;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+}
+
+#root {
+  overflow-x: hidden;
+}
+
+.glass {
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.86), rgba(15, 23, 42, 0.64));
+  box-shadow: 0 18px 50px rgba(2, 6, 23, 0.32);
+  backdrop-filter: blur(20px);
+}
+
+.field {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.72);
+  min-height: 3.25rem;
+  padding: 0.85rem 1rem;
+  font-size: 16px;
+  color: white;
+  outline: none;
+}
+
+.field:focus {
+  border-color: rgba(34, 211, 238, 0.85);
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.12);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.app-container {
+  width: min(100%, 74rem);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.phone-shell {
+  width: min(100vw, 430px);
+  min-height: 100svh;
+  margin-inline: auto;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 18% -4%, rgba(34, 211, 238, 0.22), transparent 17rem),
+    radial-gradient(circle at 100% 8%, rgba(37, 99, 235, 0.18), transparent 16rem),
+    linear-gradient(180deg, #07111f 0%, #020817 42%, #020617 100%);
+  box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.1), 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+.phone-container {
+  width: 100%;
+  padding-inline: 1rem;
+}
+
+.tap {
+  cursor: pointer;
+  transition:
+    transform 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    opacity 150ms ease;
+}
+
+.tap:active {
+  transform: scale(0.98);
+}
+
+.tap:disabled {
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (min-width: 640px) {
+  .app-container {
+    padding-inline: 1.5rem;
+  }
+}
